@@ -1,3 +1,18 @@
+<img width="1251" height="938" alt="Screenshot 2026-12-03 150009" src="https://github.com/user-attachments/assets/a6b21f5c-aa28-49f7-9375-d7c122e9db55" />
+
+
+<img width="1253" height="937" alt="Screenshot 2026-12-03 150042" src="https://github.com/user-attachments/assets/d1fe5c2d-952f-4d35-8224-cd1905302b6d" />
+
+
+
+
+
+
+
+
+
+
+
 # Ludo – a complete traditional Ludo game (Python + Pygame)
 
 Four-player local multiplayer **or** Human-vs-AI (Easy / Medium / Hard), animated dice and
